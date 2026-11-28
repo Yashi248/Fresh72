@@ -53,7 +53,7 @@ For each job, review.md has: verdict (Apply / Stretch / Skip) with one or two li
 
 ## Install
 
-Download `fresh72.skill` from the [Releases page](https://github.com/Yashi248/Fresh72/releases) (it is a zip of the `fresh72/` folder). Then:
+Download `fresh72-skill.zip` from the [Releases page](https://github.com/Yashi248/Fresh72/releases) (it is a zip of the `fresh72/` folder; you can also rename it to `fresh72.skill`). Then:
 
 **Claude app (desktop or claude.ai, including Cowork)**
 1. Open Settings and find the Skills section (under Capabilities). Make sure skills are turned on.
