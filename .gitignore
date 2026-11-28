@@ -1,0 +1,12 @@
+# Personal files: never commit these
+/profile.md
+/standard_answers.md
+/bullet_bank.md
+*.docx
+!fresh72/templates/*.docx
+Daily/
+Job_Tracker.xlsx
+!fresh72/templates/Job_Tracker.xlsx
+__pycache__/
+*.pyc
+.DS_Store
