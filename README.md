@@ -57,7 +57,7 @@ Download `fresh72-skill.zip` from the [Releases page](https://github.com/Yashi24
 
 **Claude app (desktop or claude.ai, including Cowork)**
 1. Open Settings and find the Skills section (under Capabilities). Make sure skills are turned on.
-2. Choose to upload a skill and select `fresh72.skill`. (If your app asks for a .zip, rename the file to `fresh72.zip`.)
+2. Choose to upload a skill and select `fresh72-skill.zip`. (If your app asks for a .skill, rename the file to `fresh72.skill`.)
 3. Start a new conversation. The skill loads automatically when you ask for something it covers.
 
 On Team or Enterprise plans, your admin may need to allow custom skills. Anthropic's help center has the current steps: https://support.claude.com (search "skills").
